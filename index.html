@@ -1,0 +1,65 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>しまわけ - AI写真整理</title>
+<meta name="description" content="いつものカメラで撮るだけ。写真はアルバムへ、プリントの予定はカレンダーへ。使い方とお問い合わせのページです。">
+<meta name="theme-color" content="#0b7762">
+<link rel="icon" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="wrap bar">
+    <a class="name" href="./"><img src="icon.png" alt="">しまわけ</a>
+    <nav aria-label="ページ内"><a href="#help">困ったとき</a><a href="#contact">お問い合わせ</a></nav>
+  </div>
+  <div class="wrap hero">
+    <h1>撮るだけで、<br>写真も予定も片付く</h1>
+    <p>いつものカメラで撮った写真を、iPhoneの中のAIがアルバムに分けます。学校のプリントを撮れば、行事や持ち物をカレンダーに登録します。</p>
+  </div>
+  <div class="scene" aria-hidden="true">
+    <div class="photo p1"><svg viewBox="0 0 148 148"><rect width="148" height="148" fill="#bfe6f5"/><circle cx="108" cy="38" r="15" fill="#ffc83a"/><path d="M0 128 48 62l38 40 22-26 40 40v32H0z" fill="#1c8f7a"/></svg></div>
+    <div class="photo p2"><svg viewBox="0 0 148 148"><rect width="148" height="148" fill="#eef5f2"/><rect x="16" y="16" width="70" height="10" rx="5" fill="#0b7762"/><g fill="none" stroke="#9dbfb5" stroke-width="3"><path d="M16 42h116v84H16zM54.700 42v84M93.300 42v84M16 70h116M16 98h116"/></g><rect x="59" y="74" width="30" height="20" rx="4" fill="#ffc83a"/></svg></div>
+    <div class="photo p3"><svg viewBox="0 0 148 148"><rect width="148" height="148" fill="#f7d9a8"/><circle cx="74" cy="80" r="52" fill="#fff"/><circle cx="74" cy="80" r="38" fill="#f4f0e4"/><path d="M44 84a30 30 0 0 1 60 0z" fill="#c8693a"/><path d="M44 84h60a30 30 0 0 1-60 0z" fill="#fff"/><circle cx="92" cy="72" r="7" fill="#1c8f7a"/></svg></div>
+    <div class="photo p4"><svg viewBox="0 0 148 148"><rect width="148" height="148" fill="#7fbfae"/><path d="M44 14h60v122l-10-8-10 8-10-8-10 8-10-8-10 8z" fill="#fff"/><g stroke="#9dbfb5" stroke-width="4" stroke-linecap="round"><path d="M56 34h36M56 50h20M86 50h6M56 64h20M86 64h6"/></g><path d="M56 86h36" stroke="#0b7762" stroke-width="7" stroke-linecap="round"/></svg></div>
+    <svg class="lip" viewBox="0 0 3000 64"><path d="M0 0H1390c18 0 24 8 31 22 8 17 17 24 34 24h90c17 0 26-7 34-24 7-14 13-22 31-22H3000V64H0z" fill="var(--pocket)"/></svg>
+  </div>
+</header>
+
+<main class="wrap">
+  <section>
+    <h2>カメラを閉じたら動くようにする</h2>
+    <p>最初に1回だけ設定します。設定しなくても、アプリを開けば新しい写真を分けます。</p>
+    <ol class="steps">
+      <li>「ショートカット」アプリで、オートメーションを新しく作る</li>
+      <li>きっかけに「アプリ」を選び、「カメラ」を「閉じた時」にする</li>
+      <li>「すぐに実行」を選ぶ</li>
+      <li>動作に「新しい写真をしまわけ」を追加する</li>
+      <li>カメラで1枚撮って閉じる。30秒ほどして「しまわけ」に記録が出れば完了</li>
+    </ol>
+  </section>
+
+  <section id="help">
+    <h2>困ったとき</h2>
+    <details><summary>どのiPhoneで使えますか?</summary><p>Apple Intelligenceに対応したiPhoneと、iOS 27以降が必要です。iPhoneの「設定」でApple Intelligenceをオンにしてください。</p></details>
+    <details><summary>撮っても仕分けられません</summary><p>「設定」で、写真が「フルアクセス」になっているかを確かめてください。次に、上の5つの手順をもう一度見てください。続けてたくさん撮ったときは、残りを次にカメラを閉じたときか、アプリを開いたときに分けます。</p></details>
+    <details><summary>違うアルバムに入ります</summary><p>写真をタップして、正しいアルバムを選んでください。直した内容は次の仕分けの参考になります。何度も同じ間違いをするときは、アルバムの「編集」で、入れる写真と入れない写真の文章を直してください。</p></details>
+    <details><summary>予定や持ち物が間違っています</summary><p>AIの読み取りは間違うことがあります。カレンダーの予定にあるリンクから元のプリントを開いて、見比べてください。間違いは、カレンダーで直接直せます。設定の「プリントの予定を読み直す」を使うと、カレンダーで直した内容は読み取った内容に置き換わります。</p></details>
+    <details><summary>写真が勝手に消えることはありますか?</summary><p>ありません。古いレシートや予定が過ぎたプリントは、削除するかをお聞きします。消した写真も、しばらくの間は写真アプリの「最近削除した項目」から戻せます。</p></details>
+    <details><summary>iPhoneを買い替えるときは?</summary><p>設定の「記録を書き出す」でファイルを保存し、新しいiPhoneで読み込んでください。iCloud写真を使っていないと、写真が見つからず引き継げないことがあります。カメラを閉じたら動く設定は、新しいiPhoneでもう一度必要です。</p></details>
+    <details><summary>アプリを消すと、アルバムも消えますか?</summary><p>写真、アルバム、カレンダーの予定は残ります。消えるのは、アプリの中の仕分けの記録と分け方です。</p></details>
+  </section>
+
+  <section id="contact">
+    <h2>お問い合わせ</h2>
+    <p>iPhoneの機種、iOSのバージョン、何をしたときにどうなったかを書いて、メールでお送りください。</p>
+    <a class="mail" href="mailto:shimawake.app@icloud.com?subject=%E3%81%97%E3%81%BE%E3%82%8F%E3%81%91%E3%81%AE%E3%81%8A%E5%95%8F%E3%81%84%E5%90%88%E3%82%8F%E3%81%9B">shimawake.app@icloud.com</a>
+    <p>画面の写真を付けるときは、顔、名前、学校名を隠してください。</p>
+  </section>
+</main>
+<footer><div class="wrap"><a href="privacy.html">プライバシーポリシー</a>提供者:幡司 恭平</div></footer>
+</body>
+</html>
